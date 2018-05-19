@@ -1,0 +1,1 @@
+* Make Vue/Cordova app: https://itnext.io/make-hybrid-platform-cordova-vue-webpack-2fb7031c4f9b
